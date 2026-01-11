@@ -1,4 +1,36 @@
 {
   "name": "rn-mfe-monorepo",
-  "packageManager": "yarn@4.12.0"
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/link-hostapp-node-modules.js"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@react-native/gradle-plugin": "^0.83.1",
+    "babel-jest": "^30.2.0",
+    "feature-a": "workspace:^",
+    "feature-b": "workspace:^",
+    "jest": "^29.0.0"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^7.9.0",
+    "@react-navigation/native": "^7.1.26",
+    "@react-navigation/native-stack": "^7.9.0",
+    "module-customer": "workspace:^",
+    "module-login": "workspace:^",
+    "react-native-safe-area-context": "^5.6.2",
+    "react-native-screens": "^4.19.0",
+    "rn-common-lib": "workspace:^"
+  },
+  "dependenciesMeta": {
+    "@react-native-community/cli@20.0.0": {
+      "unplugged": true
+    }
+  }
 }
