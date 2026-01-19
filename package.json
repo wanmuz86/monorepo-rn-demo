@@ -11,9 +11,12 @@
   },
   "devDependencies": {
     "@babel/core": "^7.28.5",
+    "@babel/helper-validator-identifier": "^7.28.5",
     "@babel/preset-env": "^7.28.5",
+    "@react-native/babel-preset": "0.83.1",
     "@react-native/gradle-plugin": "^0.83.1",
     "babel-jest": "^30.2.0",
+    "babel-plugin-polyfill-corejs3": "^0.13.0",
     "feature-a": "workspace:^",
     "feature-b": "workspace:^",
     "jest": "^29.0.0"

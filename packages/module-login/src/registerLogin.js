@@ -1,5 +1,6 @@
 import { addRoute, addTab } from "rn-common-lib";
-import { LoginScreen } from "./screens/LoginScreen";
+import { LoginScreen } from "./screens/LoginScreen.jsx";
+
 
 export const LoginRoutes = {
   LOGIN: "Login"
